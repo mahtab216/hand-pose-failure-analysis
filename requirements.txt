@@ -1,0 +1,7 @@
+numpy
+opencv-python
+matplotlib
+pandas
+mediapipe
+torch
+pytest
